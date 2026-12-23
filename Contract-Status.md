@@ -1,6 +1,6 @@
 # Contract status: `main` vs `unify-src`
 
-Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay of all proof files on `unify-src` (commit `bd85ce5`) with the Makefile-generated `java-constr` copies in place.
+Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay of all proof files on `unify-src` (commit `657d97e`) with the Makefile-generated `java-constr` copies in place.
 
 ## Legend
 
@@ -18,15 +18,15 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | contracts in `main`/`contracts/all.txt` | 349 |
 | block contracts (inline, forbidden as standalone) | 161 |
 | contracts needing a proof | 188 |
-| ✅ closed under `javaSemantics` on `unify-src` | 144 |
+| ✅ closed under `javaSemantics` on `unify-src` | 149 |
 | ⚠️ closed only under legacy settings | 1 |
-| ❌ stale or missing | 43 |
+| ❌ stale or missing | 38 |
 
 ### By class
 
 | class | needing proof | ✅ closed | ⚠️ legacy | ❌ open |
 |---|---:|---:|---:|---:|
-| BucketPointers | 49 | 33 | 0 | 16 |
+| BucketPointers | 49 | 37 | 0 | 12 |
 | Buffers | 24 | 22 | 0 | 2 |
 | Classifier | 37 | 28 | 1 | 8 |
 | Cleanup | 3 | 2 | 0 | 1 |
@@ -34,13 +34,13 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | SampleParameters | 5 | 5 | 0 | 0 |
 | Sorter | 30 | 24 | 0 | 6 |
 | Storage | 3 | 3 | 0 | 0 |
-| Tree | 8 | 4 | 0 | 4 |
+| Tree | 8 | 5 | 0 | 3 |
 | Constants | 2 | 2 | 0 | 0 |
 | Partition | 3 | 3 | 0 | 0 |
 | Permute | 4 | 1 | 0 | 3 |
 | Increment | 1 | 1 | 0 | 0 |
 | PartitionResult | 1 | 1 | 0 | 0 |
-| **total** | **188** | **144** | **1** | **43** |
+| **total** | **188** | **149** | **1** | **38** |
 
 ## All contracts (non-block)
 
@@ -97,10 +97,10 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 49 | BucketPointers | `BucketPointers::countElement([I,int,int,[I,int)` | model operation contract | proof file | ✅ closed |
 | 50 | BucketPointers | `BucketPointers::disjointBucketsAreaLemma([I,int,int,int,int,int)` | model operation contract | proof file | ✅ closed |
 | 51 | BucketPointers | `BucketPointers::disjointBucketsLemma(int)` | model operation contract | proof file | ✅ closed |
-| 52 | BucketPointers | `BucketPointers::elementsToReadCountClassEq(Classifier,[I,int,int,int)` | model operation contract | proof file | ❌ open (proof stale) |
-| 53 | BucketPointers | `BucketPointers::elementsToReadCountClassEqSplitBucket(Classifier,[I,int,int,int,int,boolean)` | model operation contract | proof file | ❌ open (proof stale) |
+| 52 | BucketPointers | `BucketPointers::elementsToReadCountClassEq(Classifier,[I,int,int,int)` | model operation contract | proof file | ✅ closed |
+| 53 | BucketPointers | `BucketPointers::elementsToReadCountClassEqSplitBucket(Classifier,[I,int,int,int,int,boolean)` | model operation contract | proof file | ✅ closed |
 | 54 | BucketPointers | `BucketPointers::elementsToReadCountElement([I,int,int,int)` | model operation contract | proof file | ✅ closed |
-| 55 | BucketPointers | `BucketPointers::elementsToReadCountElementSplitBucket([I,int,int,int,int,boolean)` | model operation contract | proof file | ❌ open (proof stale) |
+| 55 | BucketPointers | `BucketPointers::elementsToReadCountElementSplitBucket([I,int,int,int,int,boolean)` | model operation contract | proof file | ✅ closed |
 | 56 | BucketPointers | `BucketPointers::elementsToReadOfBucketBlockClassified(Classifier,[I,int,int,int)` | model operation contract | proof file | ✅ closed |
 | 57 | BucketPointers | `BucketPointers::elementsToReadOfBucketCountClassEq(Classifier,[I,int,int,int,int)` | model operation contract | proof file | ✅ closed |
 | 58 | BucketPointers | `BucketPointers::elementsToReadOfBucketCountElement([I,int,int,int,int)` | model operation contract | proof file | ✅ closed |
@@ -120,7 +120,7 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 72 | BucketPointers | `BucketPointers::toReadCountOfBucket(int)` | model operation contract | proof file | ✅ closed |
 | 73 | BucketPointers | `BucketPointers::writtenCountOfBucket(int)` | model operation contract | proof file | ✅ closed |
 | 74 | BucketPointers | `BucketPointers::writtenElementsCountElement([I,int,int,[I,int)` | model operation contract | proof file | ✅ closed |
-| 75 | BucketPointers | `BucketPointers::writtenElementsCountElementSplitBucket([I,int,int,[I,int)` | model operation contract | proof file | ❌ open (proof stale) |
+| 75 | BucketPointers | `BucketPointers::writtenElementsCountElementSplitBucket([I,int,int,[I,int)` | model operation contract | proof file | ✅ closed |
 | 76 | BucketPointers | `BucketPointers::writtenElementsOfBucketClassified(Classifier,[I,int,int,[I,int)` | model operation contract | proof file | ✅ closed |
 | 77 | BucketPointers | `BucketPointers::writtenElementsOfBucketCountElement([I,int,int,[I,int,int)` | model operation contract | proof file | ✅ closed |
 | 78 | Buffers | `Buffers::blockAligned(int)` | model operation contract | proof file | ✅ closed |
@@ -230,7 +230,7 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 343 | Sorter | `Sorter::sort([I,int,int,Storage)` | normal operation contract | proof file | ✅ closed |
 | 344 | Storage | `Storage::Storage()` | normal operation contract | proof (constructor check) | ✅ closed |
 | 345 | Storage | `Storage::createArray(int)` | normal operation contract | proof (constructor check) | ✅ closed |
-| 346 | Tree | `Tree::Tree([I,[I,int)` | normal operation contract | proof (constructor check) | ❌ no proof |
+| 346 | Tree | `Tree::Tree([I,[I,int)` | normal operation contract | proof (constructor check) | ✅ closed |
 | 347 | Tree | `Tree::build(int,[I,int,int)` | normal operation contract | no proof file | ❌ no proof |
 | 348 | Tree | `Tree::classify(int)` | normal operation contract | proof file | ✅ closed |
 | 349 | Tree | `Tree::classify_all([I,int,int,[I)` | normal operation contract | proof file | ✅ closed |
@@ -268,7 +268,6 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | Tree | `Tree::piLemmaUpperBound(int)` (model operation contract) | ✅ closed |
 | Tree | `Tree::piInRangeLower(int,int)` (model operation contract) | ✅ closed |
 | Tree | `Tree::piInRangeUpper(int,int)` (model operation contract) | ✅ closed |
-| Tree | `Tree::build([I)` (normal operation contract) | ❌ open |
 | Tree | `Tree::binarySearchInvariant(int,int,int)` (model operation contract) | ✅ closed |
 | Tree | `Tree::binarySearchInvariant(int,int,int)` (accessible clause) | ✅ closed |
 | Tree | `Tree::treeSearchInvariant(int,int,int,int)` (accessible clause) | ✅ closed |
@@ -283,6 +282,22 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | Tree | `Tree::piLastLevel(int,int)` (normal operation contract) | ✅ closed |
 | Tree | `Tree::powMono(int,int)` (normal operation contract) | ✅ closed |
 | Tree | `Tree::shiftPow(int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::powSum(int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::shiftEq(int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::buildLevel(int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::buildIdx(int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linCase1(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linCase2(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linCase4(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linCase8(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linCase16(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linCase32(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linCase64(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linCase128(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::linDispatch(int,int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::powCases(int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::buildInner(int,int,int,int,int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
+| Tree | `Tree::build([I)` (normal operation contract) | ❌ open |
 | Tree | `Tree::stepCore(int,int,int,int,int,int)` (normal operation contract) | ✅ closed |
 | Tree | `Tree::treeSplitterLemma(int)` (model operation contract) | ✅ closed |
 | Tree | `Tree::treeSearchInvariantLemmaImpl(int,int,int,int,int)` (normal operation contract) | ✅ closed |
@@ -307,6 +322,9 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | BucketPointers | `BucketPointers::blockAlignedMonotone(int,int)` (model operation contract) | ✅ closed |
 | BucketPointers | `BucketPointers::bucketStartMonotone(int,int)` (model operation contract) | ✅ closed |
 | BucketPointers | `BucketPointers::bucketAreaNoOverflow(int,int)` (model operation contract) | ✅ closed |
+| BucketPointers | `BucketPointers::elementsToReadOfBucketCountClassEqBounds(Classifier,[I,int,int,int,int)` (model operation contract) | ✅ closed |
+| BucketPointers | `BucketPointers::elementsToReadCountClassEqBounded(Classifier,[I,int,int,int)` (model operation contract) | ✅ closed |
+| BucketPointers | `BucketPointers::countClassOfSliceEqSplit(Classifier,[I,int,int,int,int)` (model operation contract) | ✅ closed |
 | BucketPointers | `BucketPointers::overflowBucketCharacteristic(int,int)` (model operation contract) | ✅ closed |
 | Sorter | `Sorter::seqUpd(\seq,int,int)` (model operation contract) | ❌ open |
 | Sorter | `Sorter::seqUpdSamePermLemma(\seq,\seq,int,int)` (model operation contract) | ❌ open |
