@@ -1,6 +1,6 @@
 # Contract status: `main` vs `unify-src`
 
-Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay of all proof files on `unify-src` (commit `819b3e1`) with the Makefile-generated `java-constr` copies in place.
+Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay of all proof files on `unify-src` (commit `cae8ef3`) with the Makefile-generated `java-constr` copies in place.
 
 ## Legend
 
@@ -18,21 +18,21 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | contracts in `main`/`contracts/all.txt` | 349 |
 | block contracts (inline, forbidden as standalone) | 161 |
 | contracts needing a proof | 188 |
-| ✅ closed under `javaSemantics` + `JavaCard:off` on `unify-src` | 165 |
-| ⚠️ closed only under legacy settings | 1 |
-| ❌ stale or missing | 22 |
+| ✅ closed under `javaSemantics` + `JavaCard:off` on `unify-src` | 172 |
+| ⚠️ closed only under legacy settings | 0 |
+| ❌ stale or missing | 16 |
 
 ### By class
 
 | class | needing proof | ✅ closed | ⚠️ legacy | ❌ open |
 |---|---:|---:|---:|---:|
-| BucketPointers | 49 | 45 | 0 | 4 |
+| BucketPointers | 49 | 48 | 0 | 1 |
 | Buffers | 24 | 24 | 0 | 0 |
-| Classifier | 37 | 33 | 0 | 4 |
+| Classifier | 37 | 36 | 0 | 1 |
 | Cleanup | 3 | 2 | 0 | 1 |
 | Functions | 18 | 16 | 0 | 2 |
 | SampleParameters | 5 | 5 | 0 | 0 |
-| Sorter | 30 | 25 | 1 | 4 |
+| Sorter | 30 | 26 | 0 | 4 |
 | Storage | 3 | 3 | 0 | 0 |
 | Tree | 8 | 5 | 0 | 3 |
 | Constants | 2 | 2 | 0 | 0 |
@@ -40,13 +40,13 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | Permute | 4 | 1 | 0 | 3 |
 | Increment | 1 | 1 | 0 | 0 |
 | PartitionResult | 1 | 1 | 0 | 0 |
-| **total** | **188** | **165** | **1** | **22** |
+| **total** | **188** | **172** | **0** | **16** |
 
 ## All contracts (non-block)
 
 | # | class | contract | kind | main | unify-src |
 |--:|---|---|---|---|---|
-| 1 | BucketPointers | `BucketPointers::elementsToReadOfBucketBlockClassified(Classifier,[I,int,int,int)` | accessible clause | proof file | ❌ open (proof stale) |
+| 1 | BucketPointers | `BucketPointers::elementsToReadOfBucketBlockClassified(Classifier,[I,int,int,int)` | accessible clause | proof file | ✅ closed |
 | 2 | BucketPointers | `BucketPointers::elementsToReadOfBucketCountClassEq(Classifier,[I,int,int,int,int)` | accessible clause | proof file | ✅ closed |
 | 3 | BucketPointers | `BucketPointers::elementsToReadOfBucketCountElement([I,int,int,int,int)` | accessible clause | proof file | ✅ closed |
 | 4 | BucketPointers | `BucketPointers::isAtInitialBucketState(int)` | accessible clause | proof file | ✅ closed |
@@ -55,8 +55,8 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 7 | BucketPointers | `BucketPointers::remainingWriteCountOfBucket(int)` | accessible clause | proof file | ✅ closed |
 | 8 | BucketPointers | `BucketPointers::toReadCountOfBucket(int)` | accessible clause | proof file | ✅ closed |
 | 9 | BucketPointers | `BucketPointers::writtenCountOfBucket(int)` | accessible clause | proof file | ✅ closed |
-| 10 | BucketPointers | `BucketPointers::writtenElementsOfBucketClassified(Classifier,[I,int,int,[I,int)` | accessible clause | proof file | ❌ open (proof stale) |
-| 11 | BucketPointers | `BucketPointers::writtenElementsOfBucketCountElement([I,int,int,[I,int,int)` | accessible clause | proof file | ❌ no proof |
+| 10 | BucketPointers | `BucketPointers::writtenElementsOfBucketClassified(Classifier,[I,int,int,[I,int)` | accessible clause | proof file | ✅ closed |
+| 11 | BucketPointers | `BucketPointers::writtenElementsOfBucketCountElement([I,int,int,[I,int,int)` | accessible clause | proof file | ✅ closed |
 | 12 | BucketPointers | `<inv>()` | accessible clause | proof file | ✅ closed |
 | 13 | Buffers | `Buffers::bufferElement(int,int)` | accessible clause | proof file | ✅ closed |
 | 14 | Buffers | `Buffers::bufferLen(int)` | accessible clause | proof file | ✅ closed |
@@ -168,7 +168,7 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 120 | SampleParameters | `SampleParameters::isValidForLen(int)` | model operation contract | proof file | ✅ closed |
 | 121 | Sorter | `Sorter::allBucketsInRangeSorted([I,int,int,[I,int,int,int)` | model operation contract | proof file | ✅ closed |
 | 122 | Sorter | `Sorter::allBucketsPartitioned([I,int,int,[I,int)` | model operation contract | proof file | ✅ closed |
-| 123 | Sorter | `Sorter::allBucketsPartitionedLemma(Classifier,[I,int,int,[I)` | model operation contract | proof file | ❌ open (proof stale) |
+| 123 | Sorter | `Sorter::allBucketsPartitionedLemma(Classifier,[I,int,int,[I)` | model operation contract | proof file | ✅ closed |
 | 124 | Sorter | `Sorter::bucketIndexFromOffset([I,int,int)` | model operation contract | proof file | ✅ closed |
 | 125 | Sorter | `Sorter::equalityBucketsInRange([I,int,int,[I,int,int,int)` | model operation contract | proof file | ✅ closed |
 | 126 | Sorter | `Sorter::equalityBucketsLemma(Classifier,[I,int,int,[I)` | model operation contract | proof file | ✅ closed |
@@ -194,11 +194,11 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 307 | Buffers | `Buffers::len(int)` | normal operation contract | proof file | ✅ closed |
 | 308 | Buffers | `Buffers::push(int,int)` | normal operation contract | proof file | ✅ closed |
 | 309 | Classifier | `Classifier::Classifier([I,[I,int,boolean)` | normal operation contract | proof (constructor check) | ✅ closed |
-| 310 | Classifier | `Classifier::calculate_bucket_starts([I,int,int,int,[I,Buffers)` | normal operation contract | proof file | ❌ open (proof stale) |
+| 310 | Classifier | `Classifier::calculate_bucket_starts([I,int,int,int,[I,Buffers)` | normal operation contract | proof file | ✅ closed |
 | 311 | Classifier | `Classifier::classify(int)` | normal operation contract | proof file | ✅ closed |
 | 312 | Classifier | `Classifier::classify_all([I,int,int,[I)` | normal operation contract | proof file | ✅ closed |
-| 313 | Classifier | `Classifier::classify_locally([I,int,int,[I,Buffers)` | normal operation contract | proof file | ❌ open (proof stale) |
-| 314 | Classifier | `Classifier::classify_locally_batched([I,int,int,[I,Buffers)` | normal operation contract | proof file | ❌ open (proof stale) |
+| 313 | Classifier | `Classifier::classify_locally([I,int,int,[I,Buffers)` | normal operation contract | proof file | ✅ closed |
+| 314 | Classifier | `Classifier::classify_locally_batched([I,int,int,[I,Buffers)` | normal operation contract | proof file | ✅ closed |
 | 315 | Classifier | `Classifier::equal_buckets()` | normal operation contract | proof file | ✅ closed |
 | 316 | Classifier | `Classifier::finish_batch([I,[I,int,int,int,int,[I,Buffers)` | normal operation contract | proof file | ❌ open (proof stale) |
 | 317 | Classifier | `Classifier::from_sorted_samples([I,[I,int,int)` | normal operation contract | proof file | ✅ closed |
@@ -222,7 +222,7 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 335 | SampleParameters | `SampleParameters::oversampling_factor(int)` | normal operation contract | proof file | ✅ closed |
 | 336 | Sorter | `Sorter::base_case_sort([I,int,int)` | normal operation contract | proof file | ✅ closed |
 | 337 | Sorter | `Sorter::fallback_sort([I,int,int)` | normal operation contract | proof file | ✅ closed |
-| 338 | Sorter | `Sorter::partition([I,int,int,[I,Storage)` | normal operation contract | proof file | ⚠️ closed, legacy settings (not counted) |
+| 338 | Sorter | `Sorter::partition([I,int,int,[I,Storage)` | normal operation contract | proof file | ❌ open (proof stale) |
 | 339 | Sorter | `Sorter::sample([I,int,int,Storage)` | normal operation contract | proof file | ❌ open (proof stale) |
 | 340 | Sorter | `Sorter::sample_sort([I,int,int,Storage)` | normal operation contract | proof file | ❌ open (proof stale) |
 | 341 | Sorter | `Sorter::sample_sort_recurse_on([I,int,int,Storage,[I,int,boolean,int)` | normal operation contract | proof file | ❌ open (proof stale) |
@@ -344,4 +344,4 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | Classifier | `Classifier::classify(int)` (normal operation contract.1) | ✅ closed |
 | Classifier | `Classifier::classifyAllEqHelper(int,int)` (normal operation contract) | ✅ closed |
 | Classifier | `Classifier::classifyAllNeqHelper(int,int)` (normal operation contract) | ✅ closed |
-| Sorter | `Sorter::insertion_sort([I,int,int)` (normal operation contract) | ❌ open |
+| Sorter | `Sorter::insertion_sort([I,int,int)` (normal operation contract) | ✅ closed |
