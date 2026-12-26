@@ -1,6 +1,6 @@
 # Contract status: `main` vs `unify-src`
 
-Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay of all proof files on `unify-src` (commit `36ece23`) with the Makefile-generated `java-constr` copies in place.
+Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay of all proof files on `unify-src` (commit `819b3e1`) with the Makefile-generated `java-constr` copies in place.
 
 ## Legend
 
@@ -18,9 +18,9 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | contracts in `main`/`contracts/all.txt` | 349 |
 | block contracts (inline, forbidden as standalone) | 161 |
 | contracts needing a proof | 188 |
-| ✅ closed under `javaSemantics` + `JavaCard:off` on `unify-src` | 162 |
-| ⚠️ closed only under legacy settings | 2 |
-| ❌ stale or missing | 24 |
+| ✅ closed under `javaSemantics` + `JavaCard:off` on `unify-src` | 165 |
+| ⚠️ closed only under legacy settings | 1 |
+| ❌ stale or missing | 22 |
 
 ### By class
 
@@ -28,10 +28,10 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 |---|---:|---:|---:|---:|
 | BucketPointers | 49 | 45 | 0 | 4 |
 | Buffers | 24 | 24 | 0 | 0 |
-| Classifier | 37 | 31 | 0 | 6 |
+| Classifier | 37 | 33 | 0 | 4 |
 | Cleanup | 3 | 2 | 0 | 1 |
 | Functions | 18 | 16 | 0 | 2 |
-| SampleParameters | 5 | 4 | 1 | 0 |
+| SampleParameters | 5 | 5 | 0 | 0 |
 | Sorter | 30 | 25 | 1 | 4 |
 | Storage | 3 | 3 | 0 | 0 |
 | Tree | 8 | 5 | 0 | 3 |
@@ -40,7 +40,7 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | Permute | 4 | 1 | 0 | 3 |
 | Increment | 1 | 1 | 0 | 0 |
 | PartitionResult | 1 | 1 | 0 | 0 |
-| **total** | **188** | **162** | **2** | **24** |
+| **total** | **188** | **165** | **1** | **22** |
 
 ## All contracts (non-block)
 
@@ -72,7 +72,7 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 24 | Classifier | `Classifier::isClassOfSlice([I,int,int,int)` | accessible clause | proof file | ✅ closed |
 | 25 | Classifier | `Classifier::isClassifiedBlock([I,int,int)` | accessible clause | proof file | ✅ closed |
 | 26 | Classifier | `Classifier::isClassifiedBlocksRange([I,int,int)` | accessible clause | proof file | ✅ closed |
-| 27 | Classifier | `Classifier::isClassifiedUntil([I,int,int,int,[I,Buffers)` | accessible clause | proof file | ❌ open (proof stale) |
+| 27 | Classifier | `Classifier::isClassifiedUntil([I,int,int,int,[I,Buffers)` | accessible clause | proof file | ✅ closed |
 | 28 | Classifier | `<inv>()` | accessible clause | proof file | ✅ closed |
 | 29 | Cleanup | `Cleanup::cleanedUpSlice([I,int,int,int,int,Classifier,int)` | accessible clause | proof file | ✅ closed |
 | 30 | Functions | `Functions::countElement([I,int,int,int)` | accessible clause | proof file | ✅ closed |
@@ -201,7 +201,7 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 314 | Classifier | `Classifier::classify_locally_batched([I,int,int,[I,Buffers)` | normal operation contract | proof file | ❌ open (proof stale) |
 | 315 | Classifier | `Classifier::equal_buckets()` | normal operation contract | proof file | ✅ closed |
 | 316 | Classifier | `Classifier::finish_batch([I,[I,int,int,int,int,[I,Buffers)` | normal operation contract | proof file | ❌ open (proof stale) |
-| 317 | Classifier | `Classifier::from_sorted_samples([I,[I,int,int)` | normal operation contract | proof file | ❌ open (proof stale) |
+| 317 | Classifier | `Classifier::from_sorted_samples([I,[I,int,int)` | normal operation contract | proof file | ✅ closed |
 | 318 | Classifier | `Classifier::num_buckets()` | normal operation contract | proof file | ✅ closed |
 | 319 | Cleanup | `Cleanup::cleanup([I,int,int,Buffers,[I,BucketPointers,Classifier,[I)` | normal operation contract | proof file | ❌ open (proof stale) |
 | 320 | Constants | `Constants::log2(int)` | normal operation contract | proof file | ✅ closed |
@@ -217,7 +217,7 @@ Generated from `contracts/all.txt` on `main` (349 contracts) and a full replay o
 | 330 | Permute | `Permute::permute([I,int,int,Classifier,BucketPointers,[I,[I,[I)` | normal operation contract | proof file | ❌ no proof |
 | 331 | Permute | `Permute::place_block(int,[I,int,int,Classifier,BucketPointers,[I,[I,[I)` | normal operation contract | proof file | ❌ no proof |
 | 332 | Permute | `Permute::swap_block(int,[I,int,int,Classifier,BucketPointers,[I,[I,[I)` | normal operation contract | proof file | ❌ no proof |
-| 333 | SampleParameters | `SampleParameters::SampleParameters(int)` | normal operation contract | proof (constructor check) | ⚠️ closed, legacy settings (not counted) |
+| 333 | SampleParameters | `SampleParameters::SampleParameters(int)` | normal operation contract | proof (constructor check) | ✅ closed |
 | 334 | SampleParameters | `SampleParameters::log_buckets(int)` | normal operation contract | proof file | ✅ closed |
 | 335 | SampleParameters | `SampleParameters::oversampling_factor(int)` | normal operation contract | proof file | ✅ closed |
 | 336 | Sorter | `Sorter::base_case_sort([I,int,int)` | normal operation contract | proof file | ✅ closed |
